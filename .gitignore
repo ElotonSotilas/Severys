@@ -1,0 +1,6 @@
+.git/
+Build/
+.cache/
+.compile_hash
+compile_commands.json
+.clang-tidy
